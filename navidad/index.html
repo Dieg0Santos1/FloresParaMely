@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#092f29"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Un pequeño regalo de Navidad para ti.">
+<title>Mi Navidad favorita eres tú</title>
+<style>
+:root{--cream:#fff7df;--gold:#edc986;--green:#092f29;--red:#ad3e4a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#071d1a;color:var(--cream);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:hidden}button{font:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible{outline:3px solid #ffe39b;outline-offset:5px}button, a{-webkit-tap-highlight-color:transparent}
+.hero{min-height:100svh;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:55px 20px 45px;background:radial-gradient(ellipse at 50% 30%,#245448 0%,#103a32 38%,#071d1a 76%);isolation:isolate}
+.hero:before{content:"";position:absolute;inset:15px;border:1px solid #d5b37c55;border-radius:180px 180px 12px 12px;pointer-events:none;z-index:-1}
+.sky{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}.flake{position:absolute;top:-12px;border-radius:50%;background:#fff9e7;box-shadow:0 0 8px #fff;animation:fall var(--duration) linear infinite;animation-delay:var(--delay);opacity:var(--opacity)}@keyframes fall{to{transform:translate3d(55px,110vh,0)}}
+.kicker{text-transform:uppercase;letter-spacing:.24em;font-size:.72rem;font-weight:500;color:var(--gold);margin:0 0 16px}.hero h1{font:normal clamp(2.8rem,9vw,5.6rem)/.98 Georgia,serif;letter-spacing:-.045em;margin:0;max-width:680px;text-shadow:0 3px 40px #0005}.hero h1 em{color:var(--gold);font-weight:400}.intro{font-size:1rem;line-height:1.6;color:#e9dfc4;max-width:320px;margin:18px auto 5px}
+.treeScene{position:relative;width:280px;height:286px;margin:18px auto 8px;filter:drop-shadow(0 18px 20px #0004)}.tree{position:absolute;width:240px;height:262px;left:20px;bottom:10px}.branch{position:absolute;left:50%;transform:translateX(-50%);clip-path:polygon(50% 0,62% 24%,59% 24%,77% 49%,72% 49%,91% 73%,84% 73%,100% 100%,0 100%,16% 73%,9% 73%,28% 49%,23% 49%,41% 24%,38% 24%);background:linear-gradient(110deg,#48785b,#1c5745 48%,#0a322b 90%);filter:brightness(1.1)}.b1{width:230px;height:149px;bottom:18px}.b2{width:184px;height:142px;bottom:76px;background:linear-gradient(120deg,#5c8767,#245d47 49%,#123a30)}.b3{width:122px;height:136px;bottom:129px;background:linear-gradient(120deg,#689b73,#296b50 48%,#123a30)}.trunk{position:absolute;width:23px;height:31px;bottom:0;left:calc(50% - 11px);background:linear-gradient(90deg,#6b3e2c,#a56740,#573322);border-radius:2px}.star{font-size:3.1rem;line-height:1;position:absolute;left:50%;top:-4px;transform:translateX(-50%);color:#ffe6a9;text-shadow:0 0 12px #ffd778,0 0 40px #ffbd4e;animation:twinkle 3s ease-in-out infinite;z-index:3}@keyframes twinkle{50%{filter:brightness(1.35);text-shadow:0 0 20px #ffce67,0 0 50px #ffb94c}}
+.ornament{--ball:#e5bd70;position:absolute;width:13px;height:13px;border-radius:50%;background:radial-gradient(circle at 30% 22%,#fffae6,var(--ball) 35%,#76502b);box-shadow:0 0 13px #f8cb7a99;z-index:2}.ornament.red{--ball:#c75358;box-shadow:0 0 12px #c46b6255}.lights{position:absolute;inset:0;z-index:2}.light{position:absolute;width:4px;height:4px;background:#fff6c0;border-radius:50%;box-shadow:0 0 6px 2px #f8ce75;animation:glow 2.5s ease-in-out infinite;animation-delay:var(--delay)}@keyframes glow{50%{opacity:.36}}
+.gift{position:absolute;width:53px;height:43px;bottom:0;background:linear-gradient(110deg,#d95b65,#8f2635);border-radius:3px;z-index:3;box-shadow:inset 0 -4px 0 #0002}.gift:before{content:"";position:absolute;background:#e6bf76;width:9px;height:100%;left:calc(50% - 4px)}.gift:after{content:"";position:absolute;background:#e6bf76;height:7px;width:100%;top:10px}.gift.one{left:26px;transform:rotate(-5deg)}.gift.two{right:25px;background:linear-gradient(100deg,#b88a46,#795526);width:61px;height:48px;transform:rotate(6deg)}.gift.two:before,.gift.two:after{background:#ffe1a1}.bow{position:absolute;top:-10px;left:calc(50% - 12px);width:25px;height:12px;border:3px solid #e6bf76;border-radius:50% 50% 20% 20%;transform:rotate(-8deg)}
+.primary{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border:1px solid #f6d89e;border-radius:50px;padding:14px 27px;background:linear-gradient(120deg,#f9e0ad,#d5ab63);color:#30251a;font-weight:750;box-shadow:0 7px 28px #0003;transition:transform .25s,box-shadow .25s}.primary:hover{transform:translateY(-2px);box-shadow:0 9px 34px #0005}.caption{margin:16px 0 0;color:#c9c0a7;font-size:.85rem}
+.content{max-width:680px;margin:auto;padding:58px 20px 70px;text-align:center}.content[hidden]{display:none}.letter{position:relative;background:#f7ebd5;color:#382c24;border-radius:5px 5px 22px 22px;padding:54px clamp(22px,6vw,56px) 35px;box-shadow:0 20px 54px #0006;text-align:left;border:1px solid #d7b987}.letter:before{content:"♥";display:grid;place-items:center;border-radius:50%;position:absolute;top:-25px;left:calc(50% - 25px);height:50px;width:50px;color:#f9daa3;border:3px double #b97673;background:#912f3e;box-shadow:0 3px 9px #0004;font-size:23px}.letter .date{color:#8d654f;text-align:center;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}.letter h2{font:normal 2.6rem/1.1 Georgia,serif;margin:23px 0;color:#8b3940}.letter p{line-height:1.8;font-size:1.02rem;margin:0 0 17px}.signature{font:italic 1.6rem Georgia,serif;color:#8b3940;margin-top:25px!important}.wish-section{padding:60px 0 0}.wish-section h2{font:normal clamp(1.9rem,6vw,3rem) Georgia,serif;margin:0 0 12px}.wish-section>p{color:#c9c0a7;margin:0 0 26px}.wishes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.wish{border:1px solid #bfa27566;background:linear-gradient(160deg,#17483d,#0a3029);color:#fff5df;border-radius:14px;padding:22px 6px;min-height:105px;display:flex;flex-direction:column;align-items:center;gap:10px;transition:transform .2s,border-color .2s}.wish:hover,.wish.active{transform:translateY(-3px);border-color:#e5c78b}.wish span{font:normal 2rem Georgia,serif;color:#edc986}.wish small{font-size:.78rem}.message{min-height:100px;display:grid;place-items:center;color:#ffe4a9;font:italic 1.25rem/1.5 Georgia,serif;padding:20px 15px;background:#ffffff05;border-radius:12px;margin:15px 0 33px}.finale{border-top:1px solid #d5b37c55;padding-top:30px}.finale p{margin:12px 0 24px;line-height:1.7;color:#d0c7af}.love{font:normal clamp(2.25rem,9vw,4rem)/1.1 Georgia,serif;color:var(--gold);margin:20px 0}.heart{position:fixed;pointer-events:none;z-index:9;font-size:18px;animation:burst 1.45s ease-out forwards}@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(var(--r)) scale(.4);opacity:0}}.reveal{animation:rise .7s ease-out both}@keyframes rise{from{transform:translateY(22px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media(min-width:700px){.hero:before{inset:24px;border-radius:12px}.treeScene{transform:scale(1.10);margin:29px auto 24px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.flake{top:var(--position)}.heart{display:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" aria-labelledby="title">
+<div class="sky" aria-hidden="true" id="sky"></div>
+<p class="kicker">25 de diciembre · 2026</p>
+<h1 id="title">Mi Navidad favorita<br><em>eres tú.</em></h1>
+<p class="intro">Entre todas las luces de esta noche, tú eres la que hace brillar mi mundo.</p>
+<div class="treeScene" aria-hidden="true"><div class="tree"><div class="trunk"></div><div class="branch b1"></div><div class="branch b2"></div><div class="branch b3"></div><div class="star">✦</div><div class="lights" id="lights"></div><span class="ornament red" style="left:46%;top:21%"></span><span class="ornament" style="left:34%;top:37%"></span><span class="ornament red" style="left:63%;top:43%"></span><span class="ornament" style="left:49%;top:55%"></span><span class="ornament red" style="left:27%;top:70%"></span><span class="ornament" style="left:75%;top:70%"></span><span class="ornament red" style="left:52%;top:79%"></span><span class="ornament" style="left:12%;top:83%"></span><span class="ornament" style="left:85%;top:84%"></span></div><div class="gift one"><i class="bow"></i></div><div class="gift two"><i class="bow"></i></div></div>
+<button class="primary" id="open" aria-expanded="false" aria-controls="surprise">♥ &nbsp; Abre tu regalo</button>
+<p class="caption">Hecho con mucho amor, solo para ti.</p>
+</section>
+<section class="content" id="surprise" hidden>
+<article class="letter" aria-labelledby="letter-title">
+<div class="date">Una carta de Navidad</div>
+<h2 id="letter-title">Para mi amor,</h2>
+<p>Hoy quiero regalarte algo que no se puede envolver: recordarte lo mucho que te quiero y lo feliz que me hace tenerte en mi vida.</p>
+<p>No necesito que todo sea perfecto ni que haya un montón de regalos bajo el árbol. Me basta con saber que puedo compartir contigo las risas, los abrazos y hasta los días más simples.</p>
+<p>Deseo que esta Navidad te llene de alegría, que nunca te falten motivos para sonreír y que podamos seguir construyendo recuerdos juntos.</p>
+<p>Si pudiera pedirle un deseo a la estrella del árbol, pediría que la vida nos regale muchas Navidades más, de la mano.</p>
+<p class="signature">Con todo mi amor, tu novio. ♡</p>
+</article>
+<section class="wish-section" aria-labelledby="wish-title">
+<h2 id="wish-title">Tres deseos para nosotros</h2>
+<p>Toca cada adorno del árbol.</p>
+<div class="wishes">
+<button class="wish" data-wish="Que nunca nos falten abrazos largos, de esos que hacen desaparecer cualquier mal día." aria-pressed="false"><span>♥</span><small>Amor</small></button>
+<button class="wish" data-wish="Que sigamos viviendo momentos inesperados y guardando recuerdos que nos hagan sonreír siempre." aria-pressed="false"><span>✦</span><small>Aventuras</small></button>
+<button class="wish" data-wish="Que, en cada nueva Navidad, nos encontremos con más historias, más ilusión y muchas ganas de seguir juntos." aria-pressed="false"><span>❄</span><small>Un futuro</small></button>
+</div>
+<div class="message" id="message" role="status" aria-live="polite">Elige un adorno para descubrir mi deseo.</div>
+</section>
+<section class="finale"><p>Y si alguna vez necesitas recordarlo…</p><button class="primary" id="hug">Recibe un abrazo virtual ♥</button><div id="end" hidden aria-live="polite"><h2 class="love">¡Feliz Navidad, mi amor!</h2><p>Te amo, hoy y en cada día que venga. ♡</p></div></section>
+</section>
+</main>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<52;i++){const f=document.createElement('i');f.className='flake';const size=1+Math.random()*3;f.style.cssText='left:'+Math.random()*100+'%;width:'+size+'px;height:'+size+'px;--duration:'+(8+Math.random()*13)+'s;--delay:-'+Math.random()*20+'s;--opacity:'+(0.25+Math.random()*.6)+';--position:'+Math.random()*100+'%';sky.append(f)}
+const locations=[[49,20],[41,31],[57,32],[32,43],[47,42],[62,52],[39,53],[25,57],[69,65],[52,66],[30,65],[18,76],[39,78],[65,79],[80,77],[8,88],[25,89],[52,90],[71,89],[91,88]];
+locations.forEach(([x,y],i)=>{const e=document.createElement('i');e.className='light';e.style.cssText='left:'+x+'%;top:'+y+'%;--delay:-'+(i*.31)+'s';document.getElementById('lights').append(e)});
+const open=document.getElementById('open'), surprise=document.getElementById('surprise');
+open.addEventListener('click',()=>{surprise.hidden=false;surprise.classList.add('reveal');open.setAttribute('aria-expanded','true');open.textContent='Leer tu carta ♡';surprise.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})});
+document.querySelectorAll('.wish').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.wish').forEach(w=>{w.classList.remove('active');w.setAttribute('aria-pressed','false')});b.classList.add('active');b.setAttribute('aria-pressed','true');document.getElementById('message').textContent=b.dataset.wish}));
+document.getElementById('hug').addEventListener('click',e=>{const end=document.getElementById('end');end.hidden=false;end.classList.add('reveal');if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const box=e.currentTarget.getBoundingClientRect();for(let i=0;i<32;i++){const h=document.createElement('span');h.className='heart';h.setAttribute('aria-hidden','true');h.textContent=i%3===0?'✦':'♥';h.style.color=['#ffe3a0','#e9818a','#fff1d8'][i%3];h.style.left=(box.left+box.width/2)+'px';h.style.top=box.top+'px';h.style.setProperty('--x',(Math.random()-.5)*Math.min(innerWidth,650)+'px');h.style.setProperty('--y',(-60-Math.random()*280)+'px');h.style.setProperty('--r',(Math.random()-.5)*150+'deg');document.body.append(h);setTimeout(()=>h.remove(),1500)}}end.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest'})});
+</script>
+</body></html>
